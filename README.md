@@ -1,6 +1,26 @@
 # Rick y Morty
 
-Rick y Morty es una pequeña aplicación que consumiendo una API externa muestra un listado de los personajes de la serie con detalles de los mismos y clicando en cada uno da más detalles, desarrollado con React Native
+
+Aplicación móvil desarrollada con React Native, está enfocada en el consumo de APIs REST y la creación de interfaces dinámicas y responsive.
+La app obtiene información en tiempo real desde la API pública de Rick and Morty, y permite visualizar un listado de personajes, acceder a información detallada de cada uno y navegar de forma intuitiva entre pantallas.
+
+Funcionalidades
+- Consumo de API REST externa
+- Listado dinámico de personajes
+- Vista detallada individual
+- Navegación entre pantallas
+- Interfaz responsive para dispositivos móviles
+- Manejo de estados y renderizado dinámico
+  
+Tecnologías utilizadas
+- React Native
+- JavaScript
+- Fetch API
+- React Navigation
+  
+Objetivos del proyecto
+Este proyecto fue desarrollado para fortalecer mis conocimientos en desarrollo móvil multiplataforma, una integración de servicios externos junto al diseño de interfaces móviles intuitivas, y poder gestionar componentes y estados.
+
 
 ## Cómo ejecutar e iniciar la aplicación
 
