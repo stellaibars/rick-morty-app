@@ -18,7 +18,8 @@ Tecnologías utilizadas
 - Fetch API
 - React Navigation
   
-Objetivos del proyecto
+Objetivos del proyecto:
+
 Este proyecto fue desarrollado para fortalecer mis conocimientos en desarrollo móvil multiplataforma, una integración de servicios externos junto al diseño de interfaces móviles intuitivas, y poder gestionar componentes y estados.
 
 
